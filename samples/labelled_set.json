@@ -1,0 +1,67 @@
+{
+  "name": "historical-cve-kev-snapshot",
+  "exposure": 2,
+  "positive_if_band_at_or_above": "accelerate",
+  "items": [
+    {
+      "cve_id": "CVE-2021-44228",
+      "kev": true,
+      "facts": "facts/CVE-2021-44228.json"
+    },
+    {
+      "cve_id": "CVE-2023-23397",
+      "kev": true,
+      "facts": "facts/CVE-2023-23397.json"
+    },
+    {
+      "cve_id": "CVE-2017-0144",
+      "kev": true,
+      "facts": "facts/CVE-2017-0144.json"
+    },
+    {
+      "cve_id": "CVE-2024-3400",
+      "kev": true,
+      "facts": "facts/CVE-2024-3400.json"
+    },
+    {
+      "cve_id": "CVE-2021-3156",
+      "kev": true,
+      "facts": "facts/CVE-2021-3156.json"
+    },
+    {
+      "cve_id": "CVE-2020-1472",
+      "kev": true,
+      "facts": "facts/CVE-2020-1472.json"
+    },
+    {
+      "cve_id": "CVE-2024-6387",
+      "kev": false,
+      "facts": "facts/CVE-2024-6387.json"
+    },
+    {
+      "cve_id": "CVE-2023-38545",
+      "kev": false,
+      "facts": "facts/CVE-2023-38545.json"
+    },
+    {
+      "cve_id": "CVE-2022-42889",
+      "kev": false,
+      "facts": "facts/CVE-2022-42889.json"
+    },
+    {
+      "cve_id": "CVE-2024-3094",
+      "kev": false,
+      "facts": "facts/CVE-2024-3094.json"
+    },
+    {
+      "cve_id": "CVE-2020-1971",
+      "kev": false,
+      "facts": "facts/CVE-2020-1971.json"
+    },
+    {
+      "cve_id": "CVE-2022-37434",
+      "kev": false,
+      "facts": "facts/CVE-2022-37434.json"
+    }
+  ]
+}

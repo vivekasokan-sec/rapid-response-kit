@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"id": "zero", "value": 0, "score": 0, "assumed": false},
+    {"id": "one", "value": 1, "score": 1, "assumed": false},
+    {"id": "two", "value": 2, "score": 2, "assumed": false},
+    {"id": "three", "value": 3, "score": 3, "assumed": false},
+    {"id": "default", "value": null, "score": 1, "assumed": true}
+  ],
+  "bad_values": [4, -1, 9]
+}

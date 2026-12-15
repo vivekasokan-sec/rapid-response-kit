@@ -1,0 +1,677 @@
+{
+  "cases": [
+    {
+      "cwe": "CWE-22",
+      "attack_vector": "NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-22",
+      "attack_vector": "ADJACENT_NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-22",
+      "attack_vector": "LOCAL",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-22",
+      "attack_vector": null,
+      "score": 2,
+      "flags": [
+        "attack_vector_missing"
+      ]
+    },
+    {
+      "cwe": "CWE-23",
+      "attack_vector": "NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-23",
+      "attack_vector": "ADJACENT_NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-23",
+      "attack_vector": "LOCAL",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-23",
+      "attack_vector": null,
+      "score": 2,
+      "flags": [
+        "attack_vector_missing"
+      ]
+    },
+    {
+      "cwe": "CWE-36",
+      "attack_vector": "NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-36",
+      "attack_vector": "ADJACENT_NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-36",
+      "attack_vector": "LOCAL",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-36",
+      "attack_vector": null,
+      "score": 2,
+      "flags": [
+        "attack_vector_missing"
+      ]
+    },
+    {
+      "cwe": "CWE-77",
+      "attack_vector": "NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-77",
+      "attack_vector": "ADJACENT_NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-77",
+      "attack_vector": "LOCAL",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-77",
+      "attack_vector": null,
+      "score": 2,
+      "flags": [
+        "attack_vector_missing"
+      ]
+    },
+    {
+      "cwe": "CWE-78",
+      "attack_vector": "NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-78",
+      "attack_vector": "ADJACENT_NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-78",
+      "attack_vector": "LOCAL",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-78",
+      "attack_vector": null,
+      "score": 2,
+      "flags": [
+        "attack_vector_missing"
+      ]
+    },
+    {
+      "cwe": "CWE-79",
+      "attack_vector": "NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-79",
+      "attack_vector": "ADJACENT_NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-79",
+      "attack_vector": "LOCAL",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-79",
+      "attack_vector": null,
+      "score": 2,
+      "flags": [
+        "attack_vector_missing"
+      ]
+    },
+    {
+      "cwe": "CWE-89",
+      "attack_vector": "NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-89",
+      "attack_vector": "ADJACENT_NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-89",
+      "attack_vector": "LOCAL",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-89",
+      "attack_vector": null,
+      "score": 2,
+      "flags": [
+        "attack_vector_missing"
+      ]
+    },
+    {
+      "cwe": "CWE-287",
+      "attack_vector": "NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-287",
+      "attack_vector": "ADJACENT_NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-287",
+      "attack_vector": "LOCAL",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-287",
+      "attack_vector": null,
+      "score": 2,
+      "flags": [
+        "attack_vector_missing"
+      ]
+    },
+    {
+      "cwe": "CWE-294",
+      "attack_vector": "NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-294",
+      "attack_vector": "ADJACENT_NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-294",
+      "attack_vector": "LOCAL",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-294",
+      "attack_vector": null,
+      "score": 2,
+      "flags": [
+        "attack_vector_missing"
+      ]
+    },
+    {
+      "cwe": "CWE-306",
+      "attack_vector": "NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-306",
+      "attack_vector": "ADJACENT_NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-306",
+      "attack_vector": "LOCAL",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-306",
+      "attack_vector": null,
+      "score": 2,
+      "flags": [
+        "attack_vector_missing"
+      ]
+    },
+    {
+      "cwe": "CWE-862",
+      "attack_vector": "NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-862",
+      "attack_vector": "ADJACENT_NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-862",
+      "attack_vector": "LOCAL",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-862",
+      "attack_vector": null,
+      "score": 2,
+      "flags": [
+        "attack_vector_missing"
+      ]
+    },
+    {
+      "cwe": "CWE-863",
+      "attack_vector": "NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-863",
+      "attack_vector": "ADJACENT_NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-863",
+      "attack_vector": "LOCAL",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-863",
+      "attack_vector": null,
+      "score": 2,
+      "flags": [
+        "attack_vector_missing"
+      ]
+    },
+    {
+      "cwe": "CWE-918",
+      "attack_vector": "NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-918",
+      "attack_vector": "ADJACENT_NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-918",
+      "attack_vector": "LOCAL",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-918",
+      "attack_vector": null,
+      "score": 2,
+      "flags": [
+        "attack_vector_missing"
+      ]
+    },
+    {
+      "cwe": "CWE-94",
+      "attack_vector": "NETWORK",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-94",
+      "attack_vector": "LOCAL",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-434",
+      "attack_vector": "NETWORK",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-434",
+      "attack_vector": "LOCAL",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-502",
+      "attack_vector": "NETWORK",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-502",
+      "attack_vector": "LOCAL",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-611",
+      "attack_vector": "NETWORK",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-611",
+      "attack_vector": "LOCAL",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-917",
+      "attack_vector": "NETWORK",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-917",
+      "attack_vector": "LOCAL",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-119",
+      "attack_vector": "NETWORK",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-119",
+      "attack_vector": "LOCAL",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-120",
+      "attack_vector": "NETWORK",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-120",
+      "attack_vector": "LOCAL",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-121",
+      "attack_vector": "NETWORK",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-121",
+      "attack_vector": "LOCAL",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-122",
+      "attack_vector": "NETWORK",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-122",
+      "attack_vector": "LOCAL",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-125",
+      "attack_vector": "NETWORK",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-125",
+      "attack_vector": "LOCAL",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-190",
+      "attack_vector": "NETWORK",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-190",
+      "attack_vector": "LOCAL",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-193",
+      "attack_vector": "NETWORK",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-193",
+      "attack_vector": "LOCAL",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-269",
+      "attack_vector": "NETWORK",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-269",
+      "attack_vector": "LOCAL",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-362",
+      "attack_vector": "NETWORK",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-362",
+      "attack_vector": "LOCAL",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-364",
+      "attack_vector": "NETWORK",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-364",
+      "attack_vector": "LOCAL",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-416",
+      "attack_vector": "NETWORK",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-416",
+      "attack_vector": "LOCAL",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-476",
+      "attack_vector": "NETWORK",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-476",
+      "attack_vector": "LOCAL",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-787",
+      "attack_vector": "NETWORK",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-787",
+      "attack_vector": "LOCAL",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-506",
+      "attack_vector": "NETWORK",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-506",
+      "attack_vector": "LOCAL",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-20",
+      "attack_vector": "NETWORK",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-20",
+      "attack_vector": "LOCAL",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-400",
+      "attack_vector": "NETWORK",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-400",
+      "attack_vector": "LOCAL",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-200",
+      "attack_vector": "NETWORK",
+      "score": 2,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-200",
+      "attack_vector": "LOCAL",
+      "score": 1,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-200",
+      "attack_vector": null,
+      "score": 1,
+      "flags": [
+        "attack_vector_missing"
+      ]
+    },
+    {
+      "cwe": "CWE-327",
+      "attack_vector": "NETWORK",
+      "score": 0,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-327",
+      "attack_vector": "LOCAL",
+      "score": 0,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-330",
+      "attack_vector": "NETWORK",
+      "score": 0,
+      "flags": []
+    },
+    {
+      "cwe": "CWE-330",
+      "attack_vector": "LOCAL",
+      "score": 0,
+      "flags": []
+    }
+  ],
+  "extra": {
+    "unmapped": {
+      "cwes": [
+        "CWE-999999"
+      ],
+      "attack_vector": "NETWORK",
+      "score": 1,
+      "flags": [
+        "detection_class_unmapped"
+      ]
+    },
+    "noinfo_ignored": {
+      "cwes": [],
+      "attack_vector": "NETWORK",
+      "score": 1,
+      "flags": [
+        "detection_class_unmapped"
+      ]
+    },
+    "max_wins": {
+      "cwes": [
+        "CWE-20",
+        "CWE-79"
+      ],
+      "attack_vector": "NETWORK",
+      "score": 3,
+      "flags": []
+    },
+    "tie_keeps_first_highest": {
+      "cwes": [
+        "CWE-502",
+        "CWE-917"
+      ],
+      "attack_vector": "NETWORK",
+      "score": 2,
+      "flags": [],
+      "selected": "CWE-502"
+    }
+  }
+}

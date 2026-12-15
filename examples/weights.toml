@@ -1,0 +1,19 @@
+# Relative weights. They do not need to sum to 1.
+# The composite divides by 3 * (the sum), so a 3 on every weighted dimension is 1.0.
+
+[weights]
+exploitability = 3
+exposure = 3
+impact = 2
+detection_gap = 1
+
+# Cuts on the 0-1 blind priority. A value on the boundary belongs to the higher band.
+[bands]
+act_now = 0.75
+accelerate = 0.50
+schedule = 0.25
+
+[defaults]
+# Used only when the operator has not assessed exposure.
+# 1 means "present on a segmented system until the checklist says otherwise."
+unassessed_exposure = 1

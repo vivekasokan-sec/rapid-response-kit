@@ -1,0 +1,100 @@
+{
+  "pack_version": 1,
+  "generator": "rapid-response-kit",
+  "generator_version": "0.2.0",
+  "authorized_use": "Authorized use: only use this tool on systems and code you own or are authorized to assess. It reads public vulnerability records and writes local response documents. It does not scan hosts, authenticate to targets, or generate exploit code.",
+  "cve_id": "CVE-2099-4242",
+  "blind_priority": 0.7777777777777778,
+  "band": "act-now",
+  "operational_action": "act-now",
+  "operational_reason": "Not listed in the CISA KEV snapshot. The action follows the blind band.",
+  "checklist": [
+    {
+      "text": "Confirm the CVE id and vulnStatus against the saved NVD snapshot before you act on it.",
+      "state": "open"
+    },
+    {
+      "text": "List the products and versions you actually run. CPE statements are not an inventory.",
+      "state": "open"
+    },
+    {
+      "text": "Record whether any untrusted network path can reach the component. This tool does not scan.",
+      "state": "open"
+    },
+    {
+      "text": "Replace the exposure score with evidence. Keep the 0-3 rubric definition you used.",
+      "state": "open"
+    },
+    {
+      "text": "Read the NVD description for scope limits. The score does not interpret phrases like 'only if'.",
+      "state": "open"
+    },
+    {
+      "text": "This CVE was not in the KEV snapshot. Absence is not a finding that nobody is using it.",
+      "state": "open"
+    },
+    {
+      "text": "Open every vendor advisory and patch link in the mitigation table and write down the fixed version yourself.",
+      "state": "open"
+    },
+    {
+      "text": "Decide the operational action with someone who owns the system. The band is an input to that decision.",
+      "state": "open"
+    }
+  ],
+  "mitigation": [
+    {
+      "item": "KEV required action",
+      "source": "CISA KEV lab",
+      "detail": "Not present in KEV catalog lab released 2099-04-02T00:00:00Z. Absence is not a finding that the vulnerability is unused.",
+      "owner": "unassigned",
+      "status": "open"
+    },
+    {
+      "item": "Vendor advisory or patch link",
+      "source": "NVD references",
+      "detail": "No reference tagged Vendor Advisory, Patch, or Mitigation was in this snapshot.",
+      "owner": "unassigned",
+      "status": "open"
+    },
+    {
+      "item": "Fixed version",
+      "source": "operator, from the advisory",
+      "detail": "Record the fixed version from the vendor advisory. Do not invent one.",
+      "owner": "unassigned",
+      "status": "open"
+    },
+    {
+      "item": "Emergency mitigation while the patch is pending",
+      "source": "operator",
+      "detail": "Name the control, where it sits, and what it does not cover.",
+      "owner": "unassigned",
+      "status": "open"
+    },
+    {
+      "item": "Residual risk",
+      "source": "operator",
+      "detail": "What remains true after the action above, and who accepts it.",
+      "owner": "unassigned",
+      "status": "open"
+    }
+  ],
+  "detection_stub": {
+    "sigma": "title: \"Placeholder detection stub for CVE-2099-4242\"\nid: \"9079f166-9796-5ee2-8341-e59aa04becb9\"\nstatus: experimental\ndescription: \"Placeholder only for CVE-2099-4242. Look in the access log of the affected service for requests that should not have been allowed. Replace the placeholder with a field you collect. Take specific tokens from the vendor advisory, not from an exploit write-up. ATT&CK tags, when present, are hypotheses from the CVSS vector, not a MITRE mapping of this CVE.\"\nauthor: rapid-response-kit\nlogsource:\n  category: webserver\n  definition: Replace this with the log you actually collect. The category is a hint.\ndetection:\n  selection_placeholder:\n    placeholder_field: '<replace-with-a-log-field-and-value>'\n  condition: selection_placeholder\nfalsepositives:\n  - This stub has not been matched against real logs.\nlevel: informational\ntags:\n  - cve.2099.4242\n  - attack.t1190\n",
+    "hypotheses": [
+      {
+        "technique_id": "T1190",
+        "name": "Exploit Public-Facing Application",
+        "tag": "attack.t1190",
+        "reason": "CVSS attack vector is NETWORK and privileges required is NONE."
+      }
+    ]
+  },
+  "markdown_files": [
+    "exposure-checklist.md",
+    "detection-stub.md",
+    "mitigation-table.md",
+    "stakeholder-summary.md",
+    "score.md"
+  ]
+}

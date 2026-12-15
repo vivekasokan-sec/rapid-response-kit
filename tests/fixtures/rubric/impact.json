@@ -1,0 +1,74 @@
+{
+  "cases": [
+    {
+      "id": "all-high-unchanged",
+      "confidentiality": "HIGH",
+      "integrity": "HIGH",
+      "availability": "HIGH",
+      "scope": "UNCHANGED",
+      "score": 3
+    },
+    {
+      "id": "all-high-changed",
+      "confidentiality": "HIGH",
+      "integrity": "HIGH",
+      "availability": "HIGH",
+      "scope": "CHANGED",
+      "score": 3
+    },
+    {
+      "id": "two-high",
+      "confidentiality": "HIGH",
+      "integrity": "HIGH",
+      "availability": "NONE",
+      "scope": "UNCHANGED",
+      "score": 2
+    },
+    {
+      "id": "high-and-low",
+      "confidentiality": "HIGH",
+      "integrity": "LOW",
+      "availability": "NONE",
+      "scope": "UNCHANGED",
+      "score": 1
+    },
+    {
+      "id": "low-only",
+      "confidentiality": "LOW",
+      "integrity": "NONE",
+      "availability": "NONE",
+      "scope": "UNCHANGED",
+      "score": 0
+    },
+    {
+      "id": "scope-only",
+      "confidentiality": "NONE",
+      "integrity": "NONE",
+      "availability": "NONE",
+      "scope": "CHANGED",
+      "score": 0
+    },
+    {
+      "id": "three-low",
+      "confidentiality": "LOW",
+      "integrity": "LOW",
+      "availability": "LOW",
+      "scope": "UNCHANGED",
+      "score": 1
+    },
+    {
+      "id": "availability-only",
+      "confidentiality": "NONE",
+      "integrity": "NONE",
+      "availability": "HIGH",
+      "scope": "UNCHANGED",
+      "score": 1
+    },
+    {
+      "id": "missing-cvss",
+      "cvss_present": false,
+      "score": 0,
+      "flags": ["cvss_unavailable"]
+    }
+  ]
+}

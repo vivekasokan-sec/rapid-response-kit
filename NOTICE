@@ -1,0 +1,31 @@
+Third-party notices for rapid-response-kit.
+
+The tool's own code is under the MIT license in the LICENSE file.
+These notices cover data and names that are kept in this repository
+or fetched when the tool runs. They are not a claim of endorsement.
+
+NVD
+
+This product uses the NVD API but is not endorsed or certified by the NVD.
+
+CVE Records
+
+CVE™ Record data is used under the CVE Terms of Use, https://www.cve.org/Legal/TermsOfUse. MITRE grants a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute CVE, provided that MITRE's copyright designation and this license are reproduced in the copy. Copyright © 1999-2026, The MITRE Corporation.
+
+CWE
+
+CWE™ names and identifiers are used under the CWE Terms of Use, https://cwe.mitre.org/about/termsofuse.html: free to use for research, development and commercial purposes, on the condition that MITRE's copyright designation and the license are reproduced in any copy. Copyright © 2006–2026, The MITRE Corporation.
+
+MITRE ATT&CK
+
+MITRE ATT&CK® is used under the ATT&CK Terms of Use, https://attack.mitre.org/resources/legal-and-branding/terms-of-use/. The MITRE Corporation grants a non-exclusive, royalty-free license to use ATT&CK for research, development, and commercial purposes. Any copy made for such purposes is authorized provided that MITRE's copyright designation and this license are reproduced in the copy. "© 2026 The MITRE Corporation. This work is reproduced and distributed with the permission of The MITRE Corporation."
+
+CISA KEV
+
+CISA Known Exploited Vulnerabilities catalog data is distributed under Creative Commons CC0 1.0. Use of the data does not authorize use of the CISA logo or DHS seal and does not imply endorsement by CISA or DHS.
+
+EPSS
+
+EPSS scores are published by the EPSS Special Interest Group at FIRST, https://www.first.org/epss/. Copyright © 2015-2026 Forum of Incident Response and Security Teams, Inc. Scores are free to use; attribution is requested.
+
+Intake calls the EPSS API for one CVE at a time. FIRST's guidance is that the API is for lookups and the daily CSV is the right source for bulk data. The committed cohort was built from the daily CSV.

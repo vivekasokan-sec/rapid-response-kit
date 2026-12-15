@@ -1,0 +1,20 @@
+name: False positive
+description: The score or the pack flagged something you do not think should be flagged
+title: "[false positive] "
+labels:
+  - false-positive
+body:
+  - type: input
+    id: cve
+    attributes:
+      label: CVE id
+      description: A public id, or a synthetic CVE-2099-* id if the record is private.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why you think it is wrong
+      description: Which axis, which band, and what the rationale said. Do not include exploit steps.
+    validations:
+      required: true

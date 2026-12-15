@@ -1,0 +1,76 @@
+{
+  "facts_version": 1,
+  "cve_id": "CVE-2099-4242",
+  "vuln_status": "Analyzed",
+  "published": "2099-04-02T00:00:00.000",
+  "last_modified": "2099-04-02T00:00:00.000",
+  "description": "Synthetic lab record only. The component named in the runbook sits on VIVEKA-WEB in the DNS zone viveka.lab. File copies land on VIVEKA-FTS at 192.0.2.20. The account in the runbook is viveka.admin. This text is not an advisory and not a detection.",
+  "nvd_source": "lab@viveka.lab",
+  "cvss": {
+    "version": "3.1",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "base_score": 9.8,
+    "base_severity": "CRITICAL",
+    "attack_vector": "NETWORK",
+    "attack_complexity": "LOW",
+    "privileges_required": "NONE",
+    "user_interaction": "NONE",
+    "scope": "UNCHANGED",
+    "confidentiality": "HIGH",
+    "integrity": "HIGH",
+    "availability": "HIGH",
+    "source": "lab@viveka.lab",
+    "metric_type": "Primary",
+    "metric_family": "cvssMetricV31"
+  },
+  "cvss_note": null,
+  "cvss_alternates": [],
+  "weaknesses": [
+    {
+      "cwe_id": "CWE-79",
+      "raw": "CWE-79",
+      "source": "lab@viveka.lab",
+      "metric_type": "Primary"
+    }
+  ],
+  "references": [],
+  "references_total": 0,
+  "references_truncated": false,
+  "cpes": [],
+  "cpe_total": 0,
+  "cpe_truncated": false,
+  "epss": {
+    "score": 0.42,
+    "score_raw": "0.42000",
+    "percentile": 0.97,
+    "percentile_raw": "0.97000",
+    "score_date": "2099-04-02"
+  },
+  "kev": {
+    "present": false,
+    "catalog_version": "lab",
+    "date_released": "2099-04-02T00:00:00Z",
+    "catalog_count": 0,
+    "records_in_feed": 0,
+    "count_matches_records": true,
+    "duplicate_ids": false,
+    "date_added": null,
+    "due_date": null,
+    "vendor_project": null,
+    "product": null,
+    "name": null,
+    "short_description": null,
+    "required_action": null,
+    "ransomware_use": null,
+    "notes": null,
+    "cwes": [],
+    "forensic_triage": null
+  },
+  "sources": [
+    {
+      "name": "lab",
+      "url": "https://github.com/vivekasokan-sec/rapid-response-kit",
+      "retrieved_at": "2099-04-02T00:00:00Z"
+    }
+  ]
+}

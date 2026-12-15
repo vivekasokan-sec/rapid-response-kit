@@ -1,0 +1,14 @@
+[weights]
+exploitability = 1
+exposure = 1
+impact = 1
+detection_gap = 1
+surprise = 1
+
+[bands]
+act_now = 0.75
+accelerate = 0.50
+schedule = 0.25
+
+[defaults]
+unassessed_exposure = 1

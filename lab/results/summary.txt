@@ -1,0 +1,17 @@
+ubuntu public.ecr.aws/docker/library/ubuntu@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391
+httpd public.ecr.aws/docker/library/httpd@sha256:dcba0d12e2362fb0c50ec524ae8aa1cca4a4ba7216617a57e7bbca20767e79cc
+hostname-web VIVEKA-WEB
+hostname-fts VIVEKA-FTS
+hostname-cl1 VIVEKA-CL1
+httpd-v Server version: Apache/2.4.49 (Unix) Server built:   Sep 28 2021 07:46:54 
+web-os Debian GNU/Linux 10 (buster)
+web-status running
+listen    0: 0100007F:1F90 00000000:0000 0A 00000000:00000000 00:00000000 00000000     0        0 51412 1 000000005a4c2ea5 100 0 0 10 0                     
+loopback status 200 server Apache/2.4.49 (Unix) 
+from-cl1 ConnectionRefusedError: [Errno 111] Connection refused 
+allowlist UsageError: refusing host 192.0.2.20 
+fts hits after feed copy 3
+fts hits after rrk 3
+intake wrote /tmp/facts.json 
+pack wrote pack to /tmp/pack 
+accounts viveka viveka.admin svc-viveka-backup on VIVEKA-CL1

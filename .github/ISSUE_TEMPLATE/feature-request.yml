@@ -1,0 +1,13 @@
+name: Feature request
+description: A change that stays inside the public-record boundary
+title: "[feature] "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: request
+    attributes:
+      label: What should change
+      description: Scanning, exploit payloads, and dropping the authorized-use notice are out of scope.
+    validations:
+      required: true

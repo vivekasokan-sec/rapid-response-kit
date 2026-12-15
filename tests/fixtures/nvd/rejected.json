@@ -1,0 +1,19 @@
+{
+  "totalResults": 1,
+  "format": "NVD_CVE",
+  "version": "2.0",
+  "vulnerabilities": [
+    {
+      "cve": {
+        "id": "CVE-2099-0002",
+        "vulnStatus": "Rejected",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Rejected reason: this identifier was not used. Example only."
+          }
+        ]
+      }
+    }
+  ]
+}

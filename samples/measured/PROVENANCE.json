@@ -1,0 +1,78 @@
+{
+  "retrieved_at": "2026-12-15T10:31:00Z",
+  "window_start": "2023-01-01",
+  "window_end_exclusive": "2026-01-01",
+  "seed": 20261215,
+  "negative_draw": 400,
+  "frame_n": 115187,
+  "frame_kev": 528,
+  "frame_not_kev": 114659,
+  "cohort_n": 928,
+  "cohort_kev": 528,
+  "cohort_missing_epss": 0,
+  "in_window_by_feed_year": {
+    "2021": 1713,
+    "2022": 6504,
+    "2023": 30494,
+    "2024": 38143,
+    "2025": 38333,
+    "2026": 0
+  },
+  "feeds": [
+    {
+      "year": 2021,
+      "file": "nvdcve-2.0-2021.json.gz",
+      "sha256": "f9e8830c3d46f829875afa6a32f3d73fcdbd394819f4e3bbf395916b281651ce",
+      "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2021.json.gz",
+      "in_window": 1713
+    },
+    {
+      "year": 2022,
+      "file": "nvdcve-2.0-2022.json.gz",
+      "sha256": "6a90f5e86668a1edcdadc75c9da0c7332cf53203e190569c3add1d53f045ed18",
+      "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2022.json.gz",
+      "in_window": 6504
+    },
+    {
+      "year": 2023,
+      "file": "nvdcve-2.0-2023.json.gz",
+      "sha256": "6f0945582a8c8058b0e47d7b8671a716017d847e656c6932401bc49d6230fda5",
+      "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2023.json.gz",
+      "in_window": 30494
+    },
+    {
+      "year": 2024,
+      "file": "nvdcve-2.0-2024.json.gz",
+      "sha256": "07ab43bbd36b7c8c304e4f85ae5b204a2dc5e319e4f4e1690531596943f3e3ef",
+      "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2024.json.gz",
+      "in_window": 38143
+    },
+    {
+      "year": 2025,
+      "file": "nvdcve-2.0-2025.json.gz",
+      "sha256": "f07e8815681f95511ebe7429e99b0b06e41ea52a7fdf122c56789be1c5cee4ac",
+      "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2025.json.gz",
+      "in_window": 38333
+    },
+    {
+      "year": 2026,
+      "file": "nvdcve-2.0-2026.json.gz",
+      "sha256": "bf37a270320ad2fb4ddffc0fddec824ee229344799e93a00e0f2859ec865c932",
+      "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2026.json.gz",
+      "in_window": 0
+    }
+  ],
+  "kev": {
+    "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "sha256": "efe803f6ad8c0da7e5989c87c658b3ebc656f59d9b9bbc47e84506ddfc232c22",
+    "catalog_version": "2026.12.11",
+    "date_released": "2026-12-11T20:18:40.5654Z",
+    "count": 1826,
+    "records": 1826
+  },
+  "epss": {
+    "url": "https://epss.empiricalsecurity.com/epss_scores-2026-12-14.csv.gz",
+    "sha256": "7b2be61720c19b3182422bd39d4b7f91fb04f940857f9dd3b78ab05210f03e36",
+    "score_date": "2026-12-14T12:00:20Z"
+  }
+}

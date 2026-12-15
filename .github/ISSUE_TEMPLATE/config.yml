@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security report
+    url: https://github.com/vivekasokan-sec/rapid-response-kit/security
+    about: Report a parser or credential-handling issue without exploit code. See SECURITY.md.

@@ -1,0 +1,18 @@
+# Train-selected comparison. Not the default.
+# The grid maximised training AUROC against KEV. Impact landed on 0.
+# On the held-out half the false-positive rate rose, so rrk does not load this
+# file unless you pass --weights. See docs/explained/measurement.md.
+
+[weights]
+exploitability = 4
+exposure = 3
+impact = 0
+detection_gap = 1
+
+[bands]
+act_now = 0.75
+accelerate = 0.50
+schedule = 0.25
+
+[defaults]
+unassessed_exposure = 1
