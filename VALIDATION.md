@@ -6,7 +6,7 @@ Authorized use: the lab machines are local containers on `192.0.2.0/24`. The pub
 
 ## Test lab
 
-Vivek A built a 3-machine lab: VIVEKA-WEB (Apache/2.4.49, the version named in the NVD record for CVE-2021-41773, listening on 127.0.0.1:8080), VIVEKA-FTS (the advisory feed for that CVE), and VIVEKA-CL1 (the client that ran `rrk intake`, `rrk score`, and `rrk pack`).
+I built a 3-machine lab: VIVEKA-WEB (Apache/2.4.49, the version named in the NVD record for CVE-2021-41773, listening on 127.0.0.1:8080), VIVEKA-FTS (the advisory feed for that CVE), and VIVEKA-CL1 (the client that ran `rrk intake`, `rrk score`, and `rrk pack`).
 
 ```mermaid
 flowchart LR

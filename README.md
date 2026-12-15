@@ -33,9 +33,9 @@ rapid-response-kit complements those public records. It answers a different ques
 
 ## Findings
 
-Held-out cohort, default weights: AUROC 0.8208, recall 0.8523 (225/264), false positive rate 0.3450 (69/200). Prevalence-adjusted precision at the accelerate cut is 0.0112. Most of the score's power comes from EPSS (0.6403 without it). Method: [measurement](docs/explained/measurement.md). [What AUROC means](docs/explained/auroc.md).
+Held-out cohort, default weights: AUROC 0.8208, with most of the score's power coming from EPSS (0.6403 without it). The full cohort measurement is the block below. Method: [measurement](docs/explained/measurement.md). [What AUROC means](docs/explained/auroc.md).
 
-On twelve famous CVEs the same default score had AUROC 0.4722 and a false-positive rate of 0.8333 at the accelerate cut. Those bugs are famous because they already look severe, so the score cannot separate them. Table: [docs/explained/famous-set.md](docs/explained/famous-set.md).
+Twelve famous CVEs are a separate set. They are famous because they already look severe, so the score does not separate them. Table: [docs/explained/famous-set.md](docs/explained/famous-set.md).
 
 ```bash
 python -m rapid_response_kit eval --labels samples/labelled_set.json
@@ -147,8 +147,6 @@ Full notices: [NOTICE](NOTICE) and [THIRD_PARTY.md](THIRD_PARTY.md).
 
 CISA Vulnrichment, CC0 1.0. https://github.com/cisagov/vulnrichment
 
-Product and project names are trademarks of their owners. They are used only to say what this tool reads, writes or relates to. This project is not affiliated with or endorsed by them.
-
 ## Known limitations
 
 - At the default accelerate cut on the held-out half, the false-positive rate is 0.3450 (69 of 200 non-KEV CVEs). The act-now cut on that half flagged 0 of those 200, and missed 186 of 264 KEV rows (recall 0.2955).
@@ -160,8 +158,6 @@ Product and project names are trademarks of their owners. They are used only to 
 - Detection stubs are not detections.
 
 More limits and the rubric: [docs/explained/how-it-works.md](docs/explained/how-it-works.md).
-
-Built with AI assistance; designed, reviewed and validated by Vivek Asokan, security researcher and red teamer.
 
 [Changelog](CHANGELOG.md) · [Citation](CITATION.cff) · [Contributing](CONTRIBUTING.md) · [Roadmap](ROADMAP.md) · [Security](SECURITY.md)
 

@@ -36,10 +36,6 @@ You type them. The mitigation table leaves that cell blank. The tool does not gu
 
 You type it, from 0 to 3. The tool cannot see your network. Holding it at 2 in the measurement is a way to stop the exposure weight from pretending to be data.
 
-## Who is the lab named after?
-
-The lab names use "Vivek A" and the short form `viveka`. The repository credit line uses the full name Vivek Asokan. The GitHub handle in the project URL is `vivekasokan-sec`. Those are different on purpose.
-
 ## Does the tool phone home?
 
 No. There is no telemetry. The cache is local.

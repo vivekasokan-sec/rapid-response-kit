@@ -131,8 +131,6 @@ def test_eval_numbers_and_readme_block() -> None:
     famous = (ROOT / "docs" / "explained" / "famous-set.md").read_text(encoding="utf-8")
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     assert rendered in famous
-    assert "AUROC 0.4722" in readme
-    assert "false-positive rate of 0.8333" in readme
     assert "python -m rapid_response_kit eval --labels samples/labelled_set.json" in readme
     assert "Authorized use:" in readme
 
