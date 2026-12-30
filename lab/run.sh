@@ -63,7 +63,7 @@ pairs = {
 for path, url in pairs.items():
     request = urllib.request.Request(
         url,
-        headers={"User-Agent": "rapid-response-kit/0.2.0", "Accept": "application/json"},
+        headers={"User-Agent": "rapid-response-kit/0.2.1", "Accept": "application/json"},
     )
     with urllib.request.urlopen(request, timeout=120) as response:
         body = json.load(response)

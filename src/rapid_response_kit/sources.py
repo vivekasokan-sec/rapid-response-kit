@@ -24,7 +24,7 @@ ALLOWED_HOSTS = frozenset(
     }
 )
 
-USER_AGENT = "rapid-response-kit/0.2.0"
+USER_AGENT = "rapid-response-kit/0.2.1"
 
 
 def nvd_cve_url(cve_id: str) -> str:

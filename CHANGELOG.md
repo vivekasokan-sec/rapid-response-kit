@@ -1,7 +1,10 @@
 # Changelog
 
-## Unreleased
+## 0.2.1 - 2026-12-30
 
+- Updated mypy from 2.4.1 to 2.5.0, ruff from 0.17.7 to 0.17.8, and Pygments from 2.21.0 to 2.21.1.
+- Refreshed the dependency lock `requirements-dev.txt` for the updated development dependencies.
+- The release workflow generates the CycloneDX SBOM as a workflow artifact without attempting to attach it to a GitHub Release.
 - Docs and licence notices for the NVD, CVE record, CISA KEV, FIRST EPSS, CWE, and ATT&CK material kept in this tree.
 - Removed an unverified discussion link from the CVE-2024-6387 sample.
 - Re-encoded the quickstart GIF.

@@ -1,7 +1,7 @@
 {
   "pack_version": 1,
   "generator": "rapid-response-kit",
-  "generator_version": "0.2.0",
+  "generator_version": "0.2.1",
   "authorized_use": "Authorized use: only use this tool on systems and code you own or are authorized to assess. It reads public vulnerability records and writes local response documents. It does not scan hosts, authenticate to targets, or generate exploit code.",
   "cve_id": "CVE-2099-4242",
   "blind_priority": 0.7777777777777778,

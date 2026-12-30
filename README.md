@@ -82,7 +82,7 @@ python3 -m rapid_response_kit --version
 Expected:
 
 ```text
-rrk 0.2.0
+rrk 0.2.1
 ```
 
 2. Score the synthetic lab record. Exposure `2` means you have decided that users or lateral movement can reach it. You type that number. The tool does not discover it. The names in that file are the [test lab](docs/lab-setup.md).

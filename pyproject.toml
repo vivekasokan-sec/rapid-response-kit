@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "rapid-response-kit"
-version = "0.2.0"
+version = "0.2.1"
 description = "A 72-hour defensive response pack for a newly disclosed CVE."
 readme = "README.md"
 requires-python = ">=3.11"
